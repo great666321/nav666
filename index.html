@@ -1,46 +1,44 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>我的导航</title>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>我的导航</title><meta name="description" content="常用项目与服务入口">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(160deg,#0f172a,#1e293b 55%,#0c4a6e);color:#e2e8f0;min-height:100vh;padding:32px 16px 48px}
-.wrap{max-width:880px;margin:0 auto}
-h1{font-size:30px;text-align:center;margin-bottom:8px}
-.sub{text-align:center;color:#94a3b8;font-size:14px;margin-bottom:28px}
-h2{font-size:16px;color:#7dd3fc;margin:26px 0 12px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
-a.card{display:block;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:18px;text-decoration:none;color:inherit;transition:.15s}
-a.card:hover,a.card:active{background:rgba(255,255,255,.12);transform:translateY(-2px)}
-.icon{font-size:26px;margin-bottom:10px}
-.name{font-size:17px;font-weight:600;margin-bottom:4px}
-.desc{font-size:13px;color:#94a3b8;word-break:break-all}
-footer{text-align:center;color:#64748b;font-size:12px;margin-top:36px}
-@media(max-width:560px){.grid{grid-template-columns:1fr 1fr}h1{font-size:25px}a.card{padding:14px}.name{font-size:15px}}
-</style>
-</head>
-<body>
-<div class="wrap">
-<h1>🧭 我的导航</h1>
-<p class="sub">常用项目与服务入口</p>
-<h2>我的项目</h2>
-<div class="grid">
-<a class="card" href="https://cfnew.xy.kg"><div class="icon">📡</div><div class="name">CF 节点面板</div><div class="desc">cfnew.xy.kg</div></a>
-<a class="card" href="https://imgbed666.pages.dev"><div class="icon">🖼️</div><div class="name">图床</div><div class="desc">imgbed666.pages.dev</div></a>
-<a class="card" href="https://imgbed666.pages.dev/adminLogin"><div class="icon">🛠️</div><div class="name">图床后台</div><div class="desc">imgbed666.pages.dev/adminLogin</div></a>
-<a class="card" href="https://2fa666lite.pages.dev"><div class="icon">🔐</div><div class="name">2FA 网页版</div><div class="desc">2fa666lite.pages.dev</div></a>
-<a class="card" href="https://warpsub666.pages.dev"><div class="icon">🌐</div><div class="name">WARP 订阅管理</div><div class="desc">warpsub666.pages.dev</div></a>
-</div>
-<h2>常用服务</h2>
-<div class="grid">
-<a class="card" href="https://dash.cloudflare.com"><div class="icon">☁️</div><div class="name">Cloudflare 控制台</div><div class="desc">dash.cloudflare.com</div></a>
-<a class="card" href="https://github.com/great666321"><div class="icon">🐙</div><div class="name">GitHub</div><div class="desc">github.com/great666321</div></a>
-<a class="card" href="https://mail.proton.me"><div class="icon">✉️</div><div class="name">Proton 邮箱</div><div class="desc">mail.proton.me</div></a>
-<a class="card" href="https://outlook.live.com"><div class="icon">📧</div><div class="name">Outlook</div><div class="desc">outlook.live.com</div></a>
-</div>
-<footer>nav666 · Cloudflare Pages</footer>
-</div>
-</body>
-</html>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{color-scheme:dark;--text:#f1f5f9;--muted:#a8b6c8;--glass:rgba(255,255,255,.08);--line:rgba(255,255,255,.16)}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--text);min-height:100svh;padding:42px 18px 34px;background:#08111f;overflow-x:hidden}
+.bg{position:fixed;inset:0;z-index:-1;background:linear-gradient(155deg,#071426,#0b1e35 48%,#062a3a);overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;animation:drift 14s ease-in-out infinite alternate}
+.orb.a{width:52vw;height:52vw;min-width:340px;min-height:340px;background:#2563eb;top:-22vw;left:-14vw}
+.orb.b{width:44vw;height:44vw;min-width:300px;min-height:300px;background:#0891b2;right:-16vw;top:22%}
+.orb.c{width:36vw;height:36vw;min-width:260px;min-height:260px;background:#7c3aed;left:24%;bottom:-24vw;opacity:.34}
+@keyframes drift{to{transform:translate(4vw,3vh) scale(1.08)}}
+.wrap{max-width:920px;margin:auto}
+header{text-align:center;margin-bottom:30px;animation:rise .7s cubic-bezier(.2,1.4,.3,1) both}
+.logo{width:58px;height:58px;margin:0 auto 14px;display:grid;place-items:center;border-radius:19px;background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(18px) saturate(160%);box-shadow:0 18px 45px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.25);color:#7dd3fc}
+.logo svg{width:30px;height:30px}
+h1{font-size:32px;letter-spacing:.04em}.sub{color:var(--muted);font-size:14px;margin-top:8px}
+section{margin-top:28px}h2{display:flex;align-items:center;gap:10px;font-size:16px;margin:0 2px 13px;color:#bae6fd}h2:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--line),transparent)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{position:relative;display:block;padding:19px;border-radius:20px;text-decoration:none;color:inherit;background:linear-gradient(145deg,rgba(255,255,255,.13),rgba(255,255,255,.05));border:1px solid var(--line);backdrop-filter:blur(18px) saturate(155%);-webkit-backdrop-filter:blur(18px) saturate(155%);box-shadow:0 14px 34px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.18);opacity:0;transform:translateY(22px) scale(.97);transition:transform .45s cubic-bezier(.2,1.6,.3,1),background .25s,border-color .25s,opacity .45s}
+.card.in{opacity:1;transform:none}
+.card:hover{transform:translateY(-4px) scale(1.015);background:linear-gradient(145deg,rgba(255,255,255,.18),rgba(255,255,255,.07));border-color:rgba(125,211,252,.45)}
+.card:active{transform:scale(.955);transition-duration:.12s}
+.card:focus-visible{outline:2px solid #38bdf8;outline-offset:3px}
+.icon{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;margin-bottom:14px;color:#7dd3fc;background:rgba(56,189,248,.13);border:1px solid rgba(125,211,252,.22)}
+.icon svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.name{font-size:16px;font-weight:650;margin-bottom:5px}.desc{font-size:12px;color:var(--muted);word-break:break-all;line-height:1.45}
+footer{text-align:center;color:#7c8da3;font-size:12px;margin-top:38px}
+@keyframes rise{from{opacity:0;transform:translateY(18px) scale(.98)}}
+@media(max-width:640px){body{padding:30px 14px 28px}h1{font-size:27px}.grid{grid-template-columns:1fr 1fr;gap:11px}.card{padding:15px;border-radius:17px}.icon{width:38px;height:38px;margin-bottom:11px}.name{font-size:15px}.desc{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card{opacity:1;transform:none}}
+</style></head><body><div class="bg"><i class="orb a"></i><i class="orb b"></i><i class="orb c"></i></div>
+<main class="wrap"><header><div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></div><h1>我的导航</h1><p class="sub">常用项目与服务入口</p></header><div id="app"></div><footer>nav666 · Cloudflare Pages</footer></main>
+<script>
+const I={node:'<circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/>',layers:'<path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/>',globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/>',gauge:'<path d="M4 14a8 8 0 1 1 16 0"/><path d="m12 14 4-4"/><path d="M2 20h20"/>',zap:'<path d="M13 2 4 14h6l-1 8 9-12h-6z"/>',image:'<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m4 18 5-5 3 3 3-3 5 5"/>',tool:'<path d="M14.7 6.3a4 4 0 0 0-5.4 5L3 17.6V21h3.4l6.3-6.3a4 4 0 0 0 5-5.4l-2.8 2.8-2.5-.7-.7-2.5z"/>',key:'<circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 4l3 3M14 7l3 3"/>',bell:'<path d="M18 16H6c1.5-1.7 2-3.5 2-7a4 4 0 0 1 8 0c0 3.5.5 5.3 2 7"/><path d="M10 20a2 2 0 0 0 4 0"/>',activity:'<path d="M3 12h4l3-8 4 16 3-8h4"/>',cloud:'<path d="M7 18h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.2 8.6 4.5 4.5 0 0 0 7 18z"/>',code:'<path d="m8 8-4 4 4 4M16 8l4 4-4 4"/>',mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>'};
+const groups=[['节点',[
+['CF 节点面板','https://cfnew.xy.kg','node'],['订阅面板','https://cfnext666.pages.dev/admin666','layers'],['WARP 订阅管理','https://warpsub666.pages.dev','globe'],['CF 优选测速','https://cfip666.pages.dev','gauge']]],
+['工具',[
+['GitHub 加速','https://ghproxy666.pages.dev','zap'],['图床','https://imgbed666.pages.dev','image'],['图床后台','https://imgbed666.pages.dev/adminLogin','tool'],['2FA 网页版','https://2fa666lite.pages.dev','key'],['ntfy 推送','https://ntfy666321.pages.dev','bell'],['状态监控','https://uptime666.pages.dev','activity']]],
+['账号',[
+['Cloudflare 控制台','https://dash.cloudflare.com','cloud'],['GitHub','https://github.com/great666321','code'],['Proton 邮箱','https://mail.proton.me','mail'],['Outlook','https://outlook.live.com','mail']]]];
+let n=0;document.getElementById('app').innerHTML=groups.map(([t,items])=>`<section><h2>${t}</h2><div class="grid">${items.map(([name,url,icon])=>`<a class="card" style="transition-delay:${Math.min(n++*55,700)}ms" href="${url}"><span class="icon"><svg viewBox="0 0 24 24">${I[icon]}</svg></span><div class="name">${name}</div><div class="desc">${url.replace('https://','')}</div></a>`).join('')}</div></section>`).join('');
+requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('.card').forEach(c=>{c.classList.add('in');c.addEventListener('transitionend',()=>c.style.transitionDelay='0ms',{once:true})})));
+</script></body></html>
