@@ -39,6 +39,7 @@ const groups=[['节点',[
 ['IP查询','https://ip666321.pages.dev','globe'],['GitHub 加速','https://ghproxy666.pages.dev','zap'],['图床','https://imgbed666.pages.dev','image'],['图床后台','https://imgbed666.pages.dev/adminLogin','tool'],['2FA 网页版','https://2fa666lite.pages.dev','key'],['ntfy 推送','https://ntfy666321.pages.dev','bell'],['状态监控','https://uptime666.pages.dev','activity']]],
 ['账号',[
 ['Cloudflare 控制台','https://dash.cloudflare.com','cloud'],['GitHub','https://github.com/great666321','code'],['Proton 邮箱','https://mail.proton.me','mail'],['Outlook','https://outlook.live.com','mail']]]];
-let n=0;document.getElementById('app').innerHTML=groups.map(([t,items])=>`<section><h2>${t}</h2><div class="grid">${items.map(([name,url,icon])=>`<a class="card" style="transition-delay:${Math.min(n++*55,700)}ms" href="${url}"><span class="icon"><svg viewBox="0 0 24 24">${I[icon]}</svg></span><div class="name">${name}</div><div class="desc">${url.replace('https://','')}</div></a>`).join('')}</div></section>`).join('');
+const o='工具影音节点账号';groups.sort((a,b)=>o.indexOf(a[0])-o.indexOf(b[0]));
+  let n=0;document.getElementById('app').innerHTML=groups.map(([t,items])=>`<section><h2>${t}</h2><div class="grid">${items.map(([name,url,icon])=>`<a class="card" style="transition-delay:${Math.min(n++*55,700)}ms" href="${url}"><span class="icon"><svg viewBox="0 0 24 24">${I[icon]}</svg></span><div class="name">${name}</div><div class="desc">${url.replace('https://','')}</div></a>`).join('')}</div></section>`).join('');
 requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('.card').forEach(c=>{c.classList.add('in');c.addEventListener('transitionend',()=>c.style.transitionDelay='0ms',{once:true})})));
 </script></body></html>
